@@ -1,0 +1,53 @@
+@options
+@argfile
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'C:/Users/2438077/eclipse-workspace/Dommy/Child/src/main/java;C:/Users/2438077/eclipse-workspace/Dommy/Child/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/2438077/eclipse-workspace/Dommy/Child/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Child Project 0.0.1-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' 'C:/Users/2438077/eclipse-workspace/Dommy/Child/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'Child Project 0.0.1-SNAPSHOT API'
+'C:/Users/2438077/eclipse-workspace/Dommy/Child/src/main/java/Child.java'
+C:\Users\2438077\eclipse-workspace\Dommy\Child\src\main\java\Child.java = 1756874436309
+C:\Users\2438077\eclipse-workspace\Dommy\Child\src\main\java = 1756874367253
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\generated-sources\annotations = 1756874487205
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\allclasses-index.html = 1756874490614
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\allpackages-index.html = 1756874490627
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\Child.html = 1756874490457
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\copy.svg = 1756874490815
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\element-list = 1756874490468
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\help-doc.html = 1756874490782
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\index-all.html = 1756874490734
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\index.html = 1756874490760
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\link.svg = 1756874490825
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\member-search-index.js = 1756874490681
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\module-search-index.js = 1756874490640
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\overview-tree.html = 1756874490593
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\package-search-index.js = 1756874490652
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\package-summary.html = 1756874490494
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\package-tree.html = 1756874490517
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\package-use.html = 1756874490585
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\script.js = 1756874490805
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\search-page.js = 1756874490844
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\search.html = 1756874490752
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\search.js = 1756874490836
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\stylesheet.css = 1756874490794
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\tag-search-index.js = 1756874490696
+C:\Users\2438077\eclipse-workspace\Dommy\Child\target\apidocs\type-search-index.js = 1756874490666
